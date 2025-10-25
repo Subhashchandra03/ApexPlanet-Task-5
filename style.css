@@ -1,0 +1,24 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+/* Base Styles */
+body { font-family: Arial, sans-serif; line-height:1.6; background:#f4f4f4; color:#333; }
+header { background:#333; color:#fff; padding:20px; text-align:center; }
+header nav ul { display:flex; justify-content:center; list-style:none; gap:20px; }
+header nav ul li a { color:#fff; text-decoration:none; }
+
+/* Hero Section */
+.hero { padding:50px 20px; text-align:center; }
+.hero img { width:100%; max-width:600px; margin-top:20px; }
+
+/* About & Portfolio */
+section { padding:40px 20px; text-align:center; }
+.portfolio .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:20px; }
+
+/* Footer */
+footer { background:#222; color:#fff; text-align:center; padding:15px; }
+
+/* Media Queries */
+@media (max-width:768px) {
+    header nav ul { flex-direction:column; }
+}
